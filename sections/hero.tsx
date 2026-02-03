@@ -25,7 +25,7 @@ leading-[1.1] md:leading-[1.15] lg:leading-[1.2]
           <p className="mt-6 w-[80%] md:[90%] min-[375px]:w-auto 
                         mx-auto md:mx-0 
                         text-base sm:text-lg md:text-xl 
-                    text-[#233714] text-center">
+                    text-[#233714] text-center font-gopher">
             Therapy for Adults Minneapolis, MN.
           </p>
 
