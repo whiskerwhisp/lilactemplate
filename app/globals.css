@@ -133,6 +133,13 @@
   font-style: italic;
 }
 
+@theme {
+  --breakpoint-xxs: 20rem;        /* 320px */
+  --breakpoint-xs: 23.4375rem;    /* 375px */
+  --breakpoint-smx: 26.5625rem;   /* 425px */
+}
+
+
 body {
   background: var(--background);
   color: var(--foreground);
