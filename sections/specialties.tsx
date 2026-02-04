@@ -10,10 +10,10 @@ const Specialties = () => {
       </h1>
 
       {/* Cards Container */}
-      <div className="flex flex-col md:flex-row gap-8 md:h-130 ">
+      <div className="flex flex-col md:flex-row gap-8 md:h-130">
 
         {/* Card 1 */}
-        <div className="md:w-1/3 bg-[#e5e0da] border border-[#233714] p-6 flex flex-col justify-between font-gopher">
+        <div className="min-h-[400px] md:w-1/3 bg-[#e5e0da] border border-[#233714] p-5 flex flex-col justify-between font-gopher">
           <div>
             <h3 className="text-xl font-medium text-[#3d4a3a] mb-8">
               Self-Esteem
@@ -24,7 +24,7 @@ const Specialties = () => {
           </div>
 
           <div className="mt-5 flex justify-center">
-            <div className="w-80 h-80  rounded-full overflow-hidden relative">
+            <div className="w-40 h-40 rounded-full overflow-hidden relative">
               <Image
                 src="/specialties1.webp"
                 alt="Self esteem"
@@ -36,7 +36,7 @@ const Specialties = () => {
         </div>
 
         {/* Card 2 */}
-        <div className="md:w-1/3 border bg-[#e5e0da] border-[#233714] p-6 flex flex-col justify-between font-gopher">
+        <div className="md:w-1/3 border bg-[#e5e0da] border-[#233714] p-5 flex flex-col justify-between font-gopher">
           <div>
             <h3 className="text-xl font-medium text-[#233714] mb-8 ">
               Relationships
@@ -47,7 +47,7 @@ const Specialties = () => {
           </div>
 
           <div className="mt-5 flex justify-center">
-            <div className="w-80 h-80  rounded-full overflow-hidden relative">
+            <div className="w-40 h-40   rounded-full overflow-hidden relative">
               <Image
                 src="/specialties2.webp"
                 alt="Relationships"
@@ -59,7 +59,7 @@ const Specialties = () => {
         </div>
 
         {/* Card 3 */}
-        <div className="md:w-1/3 border bg-[#e5e0da] border-[#233714] p-6 flex flex-col justify-between font-gopher">
+        <div className=" md:w-1/3 border bg-[#e5e0da] border-[#233714] p-5 flex flex-col justify-between font-gopher">
           <div>
             <h3 className="text-xl font-medium text-[#233714] mb-8">
               Burnout
@@ -70,7 +70,7 @@ const Specialties = () => {
           </div>
 
           <div className="mt-5 flex justify-center">
-            <div className="w-80 h-80 rounded-full overflow-hidden relative">
+            <div className="w-40 h-40  rounded-full overflow-hidden relative">
               <Image
                 src="/specialties3.webp"
                 alt="Burnout"
