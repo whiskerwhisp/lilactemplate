@@ -32,7 +32,7 @@ leading-[1.1] md:leading-[1.15] lg:leading-[1.2]
           <button className="mt-8 border border-[#3d4a3a] px-6 py-3 
                              text-sm sm:text-base text-[#233714]
                              hover:bg-[#233714] hover:text-white 
-                             transition-all duration-300 ">
+                             transition-all duration-700 ease-in-out ">
             CONNECT WITH ME →
           </button>
 

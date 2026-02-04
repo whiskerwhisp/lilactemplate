@@ -13,9 +13,9 @@ const Specialties = () => {
       <div className="flex flex-col md:flex-row gap-8 md:h-130">
 
         {/* Card 1 */}
-        <div className="min-h-[400px] md:w-1/3 bg-[#e5e0da] border border-[#233714] p-5 flex flex-col justify-between font-gopher">
+        <div className="md:w-1/3 bg-[#e5e0da] border border-[#233714] p-5 flex flex-col justify-between font-gopher">
           <div>
-            <h3 className="text-xl font-medium text-[#3d4a3a] mb-8">
+            <h3 className="text-xl font-medium text-[#233714] mb-8">
               Self-Esteem
             </h3>
             <p className="text-[#233714]">
@@ -87,4 +87,5 @@ const Specialties = () => {
 };
 
 export default Specialties;
+
 
