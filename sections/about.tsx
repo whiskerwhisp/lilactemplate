@@ -6,7 +6,7 @@ const About = () => {
       <div className="flex flex-col mt-5 md:flex-row items-center gap-16 md:gap-24 max-w-7xl mx-auto">
         
         {/* LEFT TEXT CONTENT */}
-        <div className="w-full md:w-1/2 flex flex-col items-start font-gopher">
+        <div className="w-full md:w-1/2 flex flex-col items-start font-gopher order-2 md:order-1">
           <h2 className="text-5xl md:text-6xl text-[#233714] mb-8 leading-tight">
             Hi, I&apos;m Lilac.
           </h2>
@@ -24,7 +24,7 @@ const About = () => {
         </div>
 
         {/* roght image content */}
-        <div className="w-full md:w-1/2 relative flex justify-center md:justify-end">
+        <div className="w-full md:w-1/2 relative flex justify-center md:justify-end order-1 md:order-2">
           
           {/* Main Arched Image */}
           <div className="relative mr-24 w-72 h-96 sm:w-80 sm:h-112.5 md:w-100 md:h-137.5 xl:w-110 xl:h-165 rounded-t-full overflow-hidden shadow-sm">
