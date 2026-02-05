@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const About = () => {
   return (
-    <section className="w-full h-[1000px] bg-[#e7e3db] xxs:px-6 xxs:py-6 md:px-15 md:py-16">
+    <section className="w-full bg-[#e7e3db] xxs:px-6 xxs:py-6 md:px-15 md:py-16">
       <div className="flex flex-col mt-5 md:flex-row items-center gap-16 md:gap-24 max-w-7xl mx-auto">
 
         {/* LEFT TEXT CONTENT */}
