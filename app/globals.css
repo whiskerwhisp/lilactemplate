@@ -1,9 +1,21 @@
 @import "tailwindcss";
 
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* prevents accidental horizontal scroll */
+}
+
+
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
+
+
 
 @theme inline {
   --color-background: var(--background);
@@ -12,6 +24,15 @@
   --font-mono: var(--font-geist-mono);
   --font-gopher: "Gopher", sans-serif;
 }
+
+
+@theme {
+  --breakpoint-xxs: 20rem;        /* 320px */
+  --breakpoint-xs: 23.4375rem;    /* 375px */
+  --breakpoint-smx: 26.5625rem;   /* 425px */
+}
+
+
 
 @font-face {
   font-family: "Gopher";
@@ -87,7 +108,6 @@
   font-family: "Gopher";
   src: url("/fonts/fonnts.com-Gopher_Bold.otf") format("opentype");
   font-weight: 600;
-  /* Integrating Bold as 600 for semibold usage or 700 */
   font-style: normal;
 }
 
@@ -133,11 +153,6 @@
   font-style: italic;
 }
 
-@theme {
-  --breakpoint-xxs: 20rem;        /* 320px */
-  --breakpoint-xs: 23.4375rem;    /* 375px */
-  --breakpoint-smx: 26.5625rem;   /* 425px */
-}
 
 
 body {

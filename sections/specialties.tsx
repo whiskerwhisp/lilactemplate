@@ -88,4 +88,3 @@ const Specialties = () => {
 
 export default Specialties;
 
-
