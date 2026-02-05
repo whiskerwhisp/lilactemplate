@@ -5,9 +5,9 @@ const SplitSection = () => {
     <section className="w-full flex flex-col md:flex-row min-h-175">
       
       {/* LEFT SIDE - Image */}
-      <div className="w-full md:w-1/2 relative min-h-125 md:min-h-full">
+      <div className="w-full md:w-1/2 relative h-68 md:h-auto">
         <Image
-          src="/split.webp" // Update with your image path
+          src="/split.webp"
           alt="Woman with eyes closed reflecting"
           fill
           className="object-cover"
@@ -19,16 +19,16 @@ const SplitSection = () => {
       <div className="w-full md:w-1/2 bg-[#c3bfca] flex flex-col justify-between font-gopher">
         
         {/* Main Text Content */}
-        <div className="px-8 md:px-20 py-20 md:py-32">
-          <h2 className="text-5xl md:text-5xl font-medium leading-tight text-[#233714] mb-12 md:leading-[1.15]">
-            You don&apos;t have to do this all <span className="italic font-normal">alone.</span>
+        <div className="px-5 md:px-8 lg:px-12 py-12 md:py-26 lg:py-32 xl:py-42 ">
+          <h2 className="text-3xl md:text-4xl xl:text-5xl font-medium leading-tight text-[#233714] mb-12 md:leading-[1.15]">
+            You don&apos;t have to do this all <span className="italic font-medium">alone.</span>
           </h2>
 
-          <p className="text-[#233714] text-lg mb-8">
+          <p className="text-[#233714] text-lg xl:text-xl -mt-5">
             If you are facing any of these, there&apos;s hope:
           </p>
 
-          <ul className="space-y-3 text-[#233714] text-lg  mb-12">
+          <ul className="space-y-3 text-[#233714] text-lg xl:text-xl xl:mt-4 pt-6 mb-12 pl-5 md:pl-3 lg:pl-8 ">
             <li className="flex items-start">
               <span className="mr-3">•</span> Persistent feelings of sadness or hopelessness
             </li>
@@ -46,14 +46,14 @@ const SplitSection = () => {
             </li>
           </ul>
 
-          <p className="text-[#233714] text-lg leading-relaxed max-w-md">
+          <p className="text-[#233714] text-lg xl:text-xl -mt-4 md:-mt-8 lg:pl-6 lg:-ml-6 xl:mt-5">
             With empathy and guidance, we&apos;ll work together to navigate the
             challenges life throws your way.
           </p>
         </div>
 
         {/* Bottom CTA Section */}
-        <div className="group w-full border-t border-black/50 py-8 flex justify-center items-center hover:bg-[#233714] transition-all duration-700 ease-in-out">
+        <div className="group w-full border-t border-[#233714]/70 py-5 md:py-2 lg:py-4 xl:py-5 md:-mt-10 lg:-mt-15 flex justify-center items-center hover:bg-[#233714] transition-all duration-700 ease-in-out">
   <button className="tracking-tight font-medium text-[#233714] group-hover:text-white transition-colors ">
     WORK WITH ME &rarr;
   </button>
