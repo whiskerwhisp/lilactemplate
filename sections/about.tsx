@@ -20,7 +20,6 @@ const About = () => {
  font-medium text-[#233714] hover:bg-[#233714] hover:text-white transition-all duration-700 ease-in-out">
             LET&apos;S CHAT &rarr;
           </button>
-
         </div>
 
         {/* roght image content */}
@@ -38,7 +37,7 @@ const About = () => {
           </div>
 
           {/* Small Overlapping Circle */}
-          <div className="absolute xl:-bottom-20 xl:-mr-15 mt-38 xs:mt-36 xs:ml-30 smx:mt-35 md:mt-94 md:-mr-20 smx:ml-34  ml-28  w-24 h-24 xs:w-28 xs:h-28 smx:w-32 smx:h-32 md:w-42 md:h-42 xl:w-48 xl:h-48  xl:w-80 xl:h-80 rounded-full overflow-hidden">
+          <div className="absolute xl:-bottom-8 xl:-mr-50 mt-38 xs:mt-36 xs:ml-30 smx:mt-35 md:mt-94 md:-mr-20 smx:ml-34  ml-28  w-24 h-24 xs:w-28 xs:h-28 smx:w-32 smx:h-32 md:w-42 md:h-42  xl:w-80 xl:h-80 rounded-full overflow-hidden">
             <Image
               src="/about2.webp"
               alt="Detail of white flowers"
