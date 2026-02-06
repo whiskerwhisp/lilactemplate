@@ -1,4 +1,3 @@
-
 "use client";
 import { useState } from "react";
 import Image from "next/image";
@@ -22,14 +21,14 @@ const FAQ = () => {
   ];
 
   return (
-    <section className="w-full bg-[#faf7f1] px-8 md:px-24 py-24">
-      <div className="flex flex-col md:flex-row items-center gap-16 md:gap-32 max-w-7xl">
-        
-        {/* LEFT SIDE - Arched Image */}
-        <div className="w-full md:w-1/2 flex justify-center md:justify-start">
-          <div className="relative ml-20 w-72 h-112.5 sm:w-80 sm:h-125 md:w-116 md:h-172 rounded-t-full overflow-hidden">
+    <section className="w-full -mb-5 bg-[#faf7f1] px-8 md:px-24 lg:px-14 py-24 md:py-48 xl:py-24 3xl:scale-150  ">
+      <div className="flex flex-col md:flex-row items-center gap-16 lg:gap-20  xl:gap-32 max-w-7xl 3xl:w-full mx-auto">
+
+        {/* LEFT */}
+        <div className="w-full -mt-14 md:w-1/2 flex justify-center md:justify-start ">
+          <div className="relative  lg:ml-14 w-35 h-52 sm:w-80 sm:h-125 lg:w-77 lg:h-118  md:w-56 md:h-86 xl:w-116 xl:h-172 rounded-t-full overflow-hidden">
             <Image
-              src="/FAQ.webp" 
+              src="/FAQ.webp"
               alt="Close up of purple textured plants"
               fill
               className="object-cover"
@@ -38,36 +37,57 @@ const FAQ = () => {
           </div>
         </div>
 
-        {/* RIGHT SIDE - FAQ Content */}
-        <div className="w-full font-gopher">
-          <h2 className="text-5xl md:text-6xl font-medium text-[#233714] mb-20">FAQs</h2>
-          <div className="border-t border-[#233714]">
-            {faqs.map((faq, index) => (
-              <div key={index} className="border-b border-[#233714]">
-                <button
-                  onClick={() =>
-                    setOpenIndex(openIndex === index ? null : index)}
-                  className="flex items-center w-full py-2 text-left group">
-                  <span className="text-7xl font-thin  text-[#233714] mr-6 transition-transform duration-700 ease-in-out">
-                    {openIndex === index ? "−" : "+"}
-                  </span>
-                  <span className="text-xl font-medium text-[#233714] md:text-5xl whitespace-nowrap">
-                    {faq.question}
-                  </span>
-                </button>
+        {/* RIGHT */}
+        <div className="w-full font-gopher sm:-mt-36 md:-mt-28 xl:-mt-36">
+          <h2 className="text-3xl sm:text-5xl md:text-4xl xl:text-5xl  font-medium text-[#233714] mb-20">
+            FAQs
+          </h2>
 
-               {/* answer here */}
-                <div 
-                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                    openIndex === index ? "max-h-40 pb-8" : "max-h-0"
-                  }`}
-                >
-                  <p className="text-[#1a2e1a] text-lg leading-relaxed font-light">
-                    {faq.answer}
-                  </p>
+          <div className="border-t -mt-8 xs-mt-8 sm:-mt-6 md:-mt-10 xl:-mt-6 border-[#233714]">
+            {faqs.map((faq, index) => {
+              const isOpen = openIndex === index;
+
+              return (
+                <div key={index} className="border-b  border-[#233714]">
+                  <button
+                    onClick={() => setOpenIndex(isOpen ? null : index)}
+                    className="flex items-center w-full py-3 sm:py-4 text-left"
+                  >
+                    {/* ICON */}
+                    <span className="relative mr-6 h-8 w-8 flex items-center justify-center">
+
+                      {/* horizontal line (static) */}
+                      <span className="absolute h-px w-full bg-[#233714]" />
+
+                      {/* vertical line (rotates & hides behind) */}
+                      <span
+                        className={`absolute h-[90%] w-px bg-gray-600 transition-transform duration-500 ease-in-out ${isOpen ? "rotate-90" : "rotate-180"
+                          }`}
+                        style={{
+                          transformOrigin: "center",
+                          zIndex: isOpen ? 0 : 1
+                        }}
+                      />
+                    </span>
+
+                    {/* QUESTION */}
+                    <span className="text-[27px] leading-[1.2] font-medium text-[#233714] md:text-3xl lg:text-[33px] xl:text-[43px] xl:whitespace-nowrap">
+                      {faq.question}
+                    </span>
+                  </button>
+
+                  {/* ANSWER */}
+                  <div
+                    className={`overflow-hidden transition-all duration-500 ease-in-out ${isOpen ? "max-h-40 pb-8" : "max-h-0"
+                      }`}
+                  >
+                    <p className="text-[#1a2e1a] text-lg leading-relaxed font-light">
+                      {faq.answer}
+                    </p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

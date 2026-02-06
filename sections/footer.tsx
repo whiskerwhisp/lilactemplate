@@ -2,10 +2,10 @@ const Footer = () => {
   return (
     <footer className="w-full bg-[#f9f7f2]">
       {/* Top Section */}
-      <div className="md:px-24 py-20 flex flex-col md:flex-row justify-between items-start gap-12 text-[#1a2e1a]">
-        
+      <div className="px-6 md:px-24 py-20 flex flex-col md:flex-row justify-between items-start gap-12 text-[#1a2e1a]">
+
         {/* Column 1: Brand & Address */}
-        <div className="flex-1">
+        <div className="flex-1 max-[425px]:text-center max-[425px]:w-full">
           <h3 className="text-4xl md:text-5xl font-medium mb-10 tracking-tight">
             Lilac Template
           </h3>
@@ -24,16 +24,16 @@ const Footer = () => {
         </div>
 
         {/* Column 2: Hours */}
-        <div className="flex-1 md:text-center">
+        <div className="flex-1 md:text-center max-[425px]:text-center max-[425px]:w-full">
           <h4 className="text-2xl md:text-3xl font-medium mb-8">Hours</h4>
           <p className="text-lg md:text-xl font-light">Monday – Friday</p>
           <p className="text-lg md:text-xl font-light mt-1">10am – 6pm</p>
         </div>
 
         {/* Column 3: Find (Show only) */}
-        <div className="flex-1 flex flex-col md:items-end">
+        <div className="flex-1 flex flex-col md:items-end max-[425px]:items-center max-[425px]:w-full">
           <h4 className="text-2xl md:text-3xl font-medium mb-8">Find</h4>
-          <div className="flex flex-col space-y-3 md:items-end">
+          <div className="flex flex-col space-y-3 md:items-end max-[425px]:items-center">
             <span className="underline text-lg md:text-xl font-light cursor-default">Home</span>
             <span className="underline text-lg md:text-xl font-light cursor-default">Contact</span>
             <span className="underline text-lg md:text-xl font-light cursor-default">Blog</span>
@@ -51,7 +51,7 @@ const Footer = () => {
         </div>
 
         <p className="text-[15px] mb-8">
-          Website Template Credits: 
+          Website Template Credits:
           <span className="underline ml-1 cursor-default">Go Bloom Creative</span>
         </p>
 

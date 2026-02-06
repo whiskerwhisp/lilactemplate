@@ -4,6 +4,7 @@ import Intro from "@/sections/intro"
 import Specialties from "@/sections/specialties"
 import Split from "@/sections/split"
 import About from "@/sections/about"
+import Office from "@/sections/office"
 import FAQ from "@/sections/FAQs"
 import PersonalBG from "@/sections/personalBG"
 import CTA from "@/sections/CTA"
@@ -17,6 +18,7 @@ const page = () => {
       <Specialties/>
       <Split/>
       <About/>
+      <Office/>
       <FAQ/>
       <PersonalBG/>
       <CTA/>
