@@ -6,7 +6,7 @@ import Split from "@/sections/split"
 import About from "@/sections/about"
 import Office from "@/sections/office"
 import FAQ from "@/sections/FAQs"
-import PersonalBG from "@/sections/personalBG"
+import ProfessionalBG from "@/sections/professionalBG"
 import CTA from "@/sections/CTA"
 import Footer from "@/sections/footer"
 const page = () => {
@@ -20,7 +20,7 @@ const page = () => {
       <About/>
       <Office/>
       <FAQ/>
-      <PersonalBG/>
+      <ProfessionalBG/>
       <CTA/>
       <Footer/>
       </>

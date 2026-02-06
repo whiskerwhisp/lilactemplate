@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-const PersonalBG = () => {
+const ProfessionalBG = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const items = [
@@ -72,4 +72,4 @@ const PersonalBG = () => {
   );
 };
 
-export default PersonalBG;
+export default ProfessionalBG;
