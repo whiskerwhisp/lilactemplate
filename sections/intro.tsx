@@ -6,7 +6,7 @@ const Intro = () => {
       <div className="w-full md:w-1/2 flex flex-col justify-between order-2 md:order-1">
         <div className="px-8 md:px-20 py-20 md:py-30">
           <div className="w-full">
-            <h2 className="text-3xl lg:text-5xl xxs:whitespace-nowrap md:-ml-12 lg:-ml-7 xl:-ml-6 font-medium  text-[#233714] xxs:-mt-10 md:mt-4 lg:mt-15 xl:mt-22 font-libre">
+            <h2 className="text-3xl lg:text-5xl xxs:whitespace-nowrap md:-ml-12 lg:-ml-7 xl:-ml-6 font-medium  text-[#233714] xxs:-mt-10 md:-mt-12 lg:mt-15 xl:mt-22 font-libre">
             Heal and Grow.
             </h2>
             <div className="space-y-4 text-[#233714] text-lg xl:text-xl font-libre leading-relaxed mt-6 md:-ml-12 lg:-ml-7 xl:-ml-6">

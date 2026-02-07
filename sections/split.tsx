@@ -8,7 +8,7 @@ const SplitSection = () => {
       <div className="w-full md:w-1/2 relative h-68 md:h-auto">
         <Image
           src="/split.jpeg"
-          alt="Woman with eyes closed reflecting"
+          alt="girlyoga"
           fill
           className="object-cover"
           priority
