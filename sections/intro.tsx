@@ -28,7 +28,7 @@ const Intro = () => {
 
       <div className="w-full md:w-1/2  relative h-[280px] md:h-[525px] lg:h-[590px] xl:h-[690px] order-1 md:order-2">
         <Image
-          src="/intro.webp"
+          src="/intro.jpeg"
           alt="Calm setting with flowers, coffee, and a notebook"
           fill
           className="object-cover"
