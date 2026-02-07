@@ -22,11 +22,9 @@ body {
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-gopher: var(--font-gopher);
 }
 
-@theme {
-  --font-libre: var(--font-libre);
-}
 
 @theme {
   --breakpoint-xxs: 20rem;        /* 320px */
@@ -36,12 +34,11 @@ body {
 }
 
 
-
-
-
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+
