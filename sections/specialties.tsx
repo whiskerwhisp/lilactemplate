@@ -15,7 +15,7 @@ const Specialties = () => {
       <div className="flex flex-col md:flex-row gap-4">
 
         {/* Card 1 */}
-        <div className="md:w-1/3 md:mb-34 bg-[#f4e4d8] border border-[#364841] p-5 flex flex-col justify-between font-libre">
+        <div className="md:w-1/3 md:mb-34 bg-[#f4e4d8] border border-[#364841] p-5 flex flex-col justify-between font-libre rounded-xl">
           <div>
             <h3 className="text-xl font-medium text-[#364841] mb-6 md:mb-4">
               Anxiety & Panic
@@ -34,11 +34,13 @@ const Specialties = () => {
                 className="object-cover"
               />
             </div> 
+           
+
           </div>
         </div>
 
         {/* Card 2 */}
-        <div className="md:w-1/3 md:mb-34 border bg-[#dce2dd] border-[#364841] p-5 flex flex-col justify-between font-libre">
+        <div className="md:w-1/3 md:mb-34 border bg-[#dce2dd] border-[#364841] p-5 flex flex-col justify-between font-libre rounded-xl">
           <div>
             <h3 className="text-xl font-medium text-[#364841] mb-6  md:mb-4">
               Trauma Recovery
@@ -61,7 +63,7 @@ const Specialties = () => {
         </div>
 
         {/* Card 3 */}
-        <div className=" md:w-1/3 border md:mb-34 bg-[#f4e4d8] border-[#364841] p-5 flex flex-col justify-between font-libre">
+        <div className=" md:w-1/3 border md:mb-34 bg-[#f4e4d8] border-[#364841] p-5 flex flex-col justify-between font-libre rounded-xl">
           <div>
             <h3 className="text-xl font-medium text-[#364841] mb-6 md:mb-4">
             Burnout & Perfectionism
